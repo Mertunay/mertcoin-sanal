@@ -1,0 +1,9 @@
+MERTCOIN BOT
+
+Bu paket sanal testtir. Binance hesabina emir gondermez.
+Yayin esigi gecmedigi icin karli bir bot degildir.
+Acilinca kayitli arsivin son 45 gununu, yalniz geri cekilme kuraliyla kagitta hesaplar.
+Arsiv dosyasi yoksa ilk acilis onu Binance arsivinden indirir. Bu birkaç dakika surebilir. Pencere acik kalsin.
+
+Baslatmak: BASLAT.bat
+Kural testi: TEST.bat
