@@ -1,0 +1,92 @@
+{
+  "izin": false,
+  "kaynak": "data.binance.vision USD-M 1h",
+  "kesit": "2026-08-22",
+  "sonuclar": [
+    {
+      "tam": {
+        "ad": "kirilim",
+        "baslangic": "2026-01-01",
+        "bitis": "2026-11-30",
+        "islem": 88,
+        "kazanc": 22,
+        "kayip": 66,
+        "net": 12.44,
+        "profit_factor": 1.23,
+        "dusüş": 13.17,
+        "long": 50,
+        "short": 38
+      },
+      "bagimsiz": {
+        "ad": "kirilim",
+        "baslangic": "2026-08-22",
+        "bitis": "2026-11-30",
+        "islem": 34,
+        "kazanc": 8,
+        "kayip": 26,
+        "net": -0.01,
+        "profit_factor": 1.0,
+        "dusüş": 9.95,
+        "long": 19,
+        "short": 15
+      }
+    },
+    {
+      "tam": {
+        "ad": "ortalamaya",
+        "baslangic": "2026-01-01",
+        "bitis": "2026-11-30",
+        "islem": 591,
+        "kazanc": 177,
+        "kayip": 414,
+        "net": -63.73,
+        "profit_factor": 0.74,
+        "dusüş": 88.02,
+        "long": 254,
+        "short": 337
+      },
+      "bagimsiz": {
+        "ad": "ortalamaya",
+        "baslangic": "2026-08-22",
+        "bitis": "2026-11-30",
+        "islem": 198,
+        "kazanc": 65,
+        "kayip": 133,
+        "net": -19.61,
+        "profit_factor": 0.84,
+        "dusüş": 35.24,
+        "long": 93,
+        "short": 105
+      }
+    },
+    {
+      "tam": {
+        "ad": "geri_cekilme",
+        "baslangic": "2026-01-01",
+        "bitis": "2026-11-30",
+        "islem": 303,
+        "kazanc": 72,
+        "kayip": 231,
+        "net": 44.5,
+        "profit_factor": 1.23,
+        "dusüş": 28.55,
+        "long": 145,
+        "short": 158
+      },
+      "bagimsiz": {
+        "ad": "geri_cekilme",
+        "baslangic": "2026-08-22",
+        "bitis": "2026-11-30",
+        "islem": 81,
+        "kazanc": 21,
+        "kayip": 60,
+        "net": 27.28,
+        "profit_factor": 1.6,
+        "dusüş": 14.49,
+        "long": 38,
+        "short": 43
+      }
+    }
+  ],
+  "neden": "Geri çekilme kuralının bağımsız dönemi pozitiftir: 81 işlem, net +27,28 USDT, profit factor 1,60. Bu, yayın için yetmez. Bağımsız işlem sayısı 300'ün altındadır, en derin düşüş 14,49 USDT ile yüzde 10 hedefinin üzerindedir, tam dönem profit factor 1,23'tür. Maliyet stresi ve 30 günlük canlı sanal test yapılmamıştır. Kırılım bağımsız dönemde negatife yakındır. Ortalamaya dönüş her iki dönemde zarar yazmıştır ve kaldırılmıştır. Yeni işlem açılmaz. Gerçek emir kapalıdır."
+}
